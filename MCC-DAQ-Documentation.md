@@ -50,7 +50,10 @@ The code for this application was designed to be reusable. The `Controller`, `Pl
 * Application runtime code can be entered into the `main_update()` method.
 * Application exit code can be entered into the `on_closing()` method.
 
-The `main_thread()` method should not be changed as it regulates the app to run `main_update()` at the interval specified by the `refresh_time` variable with a accuracy of ± 3ms.
+The `main_thread()` method should not be changed as it regulates the app to run `main_update()` at the interval specified by the `refresh_time` variable with an accuracy of ± 3ms.
+
+More information on creating a `.bat` file to run the main Python file of your code can be found [Here](https://github.com/EthanThePorter/MCC-DAQ/blob/master/README.txt).
+
 ```python
 class App(Tk):
 
