@@ -57,6 +57,11 @@ The `main_thread()` method should not be changed as it regulates the app to run 
 More information on creating a `.bat` file to run the main Python file of your code can be found [Here](https://github.com/EthanThePorter/MCC-DAQ/blob/master/README.txt).
 
 ```python
+from tkinter import *
+import numpy as np
+import time
+
+
 class App(Tk):
 
 
